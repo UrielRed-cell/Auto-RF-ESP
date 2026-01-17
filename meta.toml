@@ -1,0 +1,14 @@
+[proyecto]
+id="PI-R01EXMV-NC"
+empresa="Puma Industrias"
+categoria="Robotica"
+tipo="Auto explorador"
+version="01"
+descripcion="Robot explorador version 01 con moviento total en plano bidimensional"
+[electronica]
+umc="ESP32-WROOM"
+control_motores="L298N"
+voltaje_logico="5V"
+voltaje_umc="5V"
+[pines]
+[red]
